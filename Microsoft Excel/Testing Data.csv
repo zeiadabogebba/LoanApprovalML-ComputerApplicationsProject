@@ -1,0 +1,12 @@
+person_age,person_gender,person_education,person_income,person_emp_exp,person_home_ownership,loan_amnt,loan_intent,loan_int_rate,loan_percent_income,cb_person_cred_hist_length,credit_score,previous_loan_defaults_on_file
+26,male,High School,252699,7,RENT,15000,PERSONAL,12.99,0.06,4,625,Yes
+26,female,High School,36849,3,MORTGAGE,6500,VENTURE,6.62,0.18,3,633,No
+25,male,Bachelor,198923,3,RENT,14950,EDUCATION,6.62,0.08,3,602,Yes
+22,female,Master,41769,0,RENT,14900,EDUCATION,15.37,0.36,2,665,No
+24,male,High School,67159,3,RENT,14900,PERSONAL,11.83,0.22,3,598,Yes
+22,male,Bachelor,71458,0,RENT,14900,MEDICAL,13.57,0.21,3,682,Yes
+21,female,Associate,36974,0,MORTGAGE,7600,PERSONAL,6.03,0.21,4,505,Yes
+25,male,Bachelor,39111,3,RENT,14850,DEBTCONSOLIDATION,8.9,0.38,4,527,No
+25,female,Bachelor,35409,2,RENT,14800,MEDICAL,7.49,0.42,3,448,No
+23,female,Bachelor,36959,5,MORTGAGE,1000,DEBTCONSOLIDATION,6.62,0.03,3,702,No
+23,female,High School,36740,0,MORTGAGE,4375,VENTURE,6.62,0.12,2,674,Yes
